@@ -1,8 +1,0 @@
-{
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "node local-server.js",
-    "build": "node -e \"process.exit(0)\""
-  }
-}
